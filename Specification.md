@@ -22,6 +22,20 @@ A modal filling most of the screen contains the list of modules. Each module has
 
 For example: A school module could have a card that shows the list of homework, the lessons you need to attend that day and a timer showing how much time is left until the break or the next lesson.
 
+# Projects module
+
+## Home card components
+
+* Small columns
+
+## Quick actions
+
+* Add new {column name}
+
+## Features
+
+This module provides a simple interface to manage your projects. Any number of columns can be made but by default there's Ideas, Todo, In Progress and Done. Each item has a name, and could have a description and deadline. They can also be moved freely between the other items and columns.
+
 # Development
 
 ## Technologies
